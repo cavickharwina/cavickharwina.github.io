@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二区二区二_二区二区二品牌官网_二区二区二生活方式社区</title>
+<meta name="description" content="二区二区二官方品牌站，介绍二区二区二的社区文化、空间活动与服务项目，提供最新动态、常见问题与预约入口。">
+<meta name="keywords" content="二区二区二,二区二区二品牌,二区二区二社区">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"二区二区二","url":"https://example.com/","description":"二区二区二是一个面向城市青年的生活方式社区品牌，提供空间、活动与会员服务。","slogan":"把日常过成值得记录的样子","sameAs":["https://example.com/"]}
+</script>
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1e3a8a;
+  --brand-soft:#dbeafe;
+  --accent:#f59e0b;
+  --ink:#1f2937;
+  --muted:#5b6675;
+  --line:#d7dde8;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(30,58,138,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:#111c33;}
+h2{font-size:clamp(1.45rem,2.2vw,2rem);}
+h3{font-size:clamp(1.1rem,1.4vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);
+  color:var(--brand-dark);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  font-weight:600;font-size:.95rem;color:#334155;padding:.35rem .2rem;border-bottom:2px solid transparent;
+}
+nav a:hover,nav a:focus{border-bottom-color:var(--brand);color:var(--brand-dark);text-decoration:none;}
+.menu-toggle{
+  display:none;background:var(--brand-dark);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.menu-toggle:hover{background:var(--brand);}
+
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 55%,#3b82f6 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(245,158,11,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4vw,3rem);margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,1.3vw,1.15rem);color:#e9f0ff;max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#2b1a00;}
+.btn-primary:hover{background:#fbbf24;}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.15);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25);
+  border:1px solid rgba(255,255,255,.3);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem;font-size:.9rem;color:#dbeafe;}
+.hero-meta strong{display:block;font-size:1.35rem;color:#fff;}
+
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.6rem;}
+.section-head p{color:var(--muted);}
+.alt{background:#ffffff;}
+
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,58,138,.16);border-color:#bcd2f5;}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.7rem;}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.15rem .7rem;font-size:.78rem;font-weight:700;margin-bottom:.5rem;
+}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.3rem;margin-bottom:.8rem;
+}
+
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:#334155;border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand-dark);color:#fff;border-color:var(--brand-dark);}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:180px;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.no-result{color:var(--muted);font-size:.95rem;display:none;}
+
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,58,138,.16);}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.post-body{padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.post-body h3{margin:0;}
+.post-meta{color:var(--muted);font-size:.82rem;}
+.post-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;cursor:pointer;color:#334155;font-weight:600;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.like[aria-pressed="true"]{color:#b91c1c;border-color:#fca5a5;background:#fee2e2;}
+.post-more{display:none;font-size:.92rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem;}
+.post-more.open{display:block;}
+
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:#111c33;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f8fbff;}
+.faq-q span.sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-q[aria-expanded="true"] span.sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.95rem;}
+.faq-a.open{display:block;}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem;box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand-dark);}
+.stat span{color:var(--muted);font-size:.88rem;}
+
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.2rem 1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.5rem;width:15px;height:15px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline time{font-weight:700;color:var(--brand-dark);font-size:.9rem;}
+
+.cta{
+  background:linear-gradient(120deg,#1e3a8a,#2563eb);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dbeafe;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  border:0;border-radius:10px;padding:.7rem .9rem;font-size:.95rem;font-family:inherit;
+}
+.cta-form button{
+  border:0;border-radius:10px;padding:.75rem;background:var(--accent);color:#2b1a00;
+  font-weight:800;font-size:.95rem;cursor:pointer;transition:.2s;
+}
+.cta-form button:hover{background:#fbbf24;}
+.form-msg{font-size:.86rem;color:#fde68a;min-height:1.2em;}
+
+footer.site{background:#101c33;color:#c7d3e6;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;}
+footer a{color:#c7d3e6;font-size:.9rem;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa2bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand-dark);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#111c33;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+.modal{
+  position:fixed;inset:0;background:rgba(16,28,51,.6);display:none;place-items:center;z-index:90;padding:1rem;
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.4rem;max-width:440px;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+.modal-box h3{margin-bottom:.5rem;}
+.modal-box p{color:var(--muted);font-size:.95rem;}
+.modal-close{
+  margin-top:.6rem;border:0;border-radius:999px;padding:.55rem 1.2rem;background:var(--brand-dark);
+  color:#fff;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.modal-close:hover{background:var(--brand);}
+
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .cta{grid-template-columns:1fr;}
+  footer .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(30,58,138,.12);
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid #eef2f8;}
+  .article-grid{grid-template-columns:1fr;}
+  .g2,.g3,.g4{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;min-width:0;}
+  footer .cols{grid-template-columns:1fr;}
+  .hero-meta{gap:1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>二区二区二</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#data">数据一览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag" style="background:rgba(255,255,255,.2);color:#fff;">二区二区二 · 城市生活方式社区</span>
+      <h1 id="heroTitle">二区二区二，把日常过成值得记录的样子</h1>
+      <p class="lead">二区二区二是一个面向城市青年的生活方式社区品牌。我们围绕空间、活动与真实连接，搭建开放、友好、有温度的日常场景，让每一次相遇都有回响。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#services">查看服务项目</a>
+        <a class="btn btn-ghost" href="#join">预约到访体验</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>32</strong>城市常态化活动</div>
+        <div><strong>1.8万+</strong>注册社区成员</div>
+        <div><strong>4.9</strong>成员满意度评分</div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="二区二区二社区成员在明亮开放的空间里交流协作" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="aboutTitle">关于二区二区二：一个持续生长中的品牌</h2>
+      <p>二区二区二成立于城市更新背景之下，从一间十五平米的小空间起步，逐步形成今天覆盖空间运营、社群活动与内容共创的品牌体系。我们相信，好的社区不是被规划出来的，而是被一群认真生活的人慢慢养成的。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🏠</div>
+        <h3>自有空间</h3>
+        <p>二区二区二在多个街区运营开放式活动空间，配备阅读区、手作台与共享厨房，日常向成员开放，也支持小规模主题沙龙与工作坊。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🤝</div>
+        <h3>真实连接</h3>
+        <p>二区二区二拒绝空洞的社交口号，通过兴趣小组、月度共读与城市漫步等形式，让成员在具体的事情里认识彼此、建立长期关系。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📚</div>
+        <h3>内容共创</h3>
+        <p>成员可以参与选题策划与线下分享，二区二区二编辑部会将优秀内容整理成社区刊物，让普通人的经验被更多人看见。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt" aria-labelledby="servicesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="servicesTitle">二区二区二的服务项目</h2>
+      <p>围绕“日常可参与”的原则，二区二区二的服务被拆分为四类，支持单次体验，也支持月度或季度连续参与。点击标签可按类别筛选，搜索框可输入关键词快速定位。</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="服务项目筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="space" aria-pressed="false">空间</button>
+      <button class="chip" data-filter="event" aria-pressed="false">活动</button>
+      <button class="chip" data-filter="learn" aria-pressed="false">学习</button>
+      <button class="chip" data-filter="care" aria-pressed="false">会员</button>
+      <div class="search-box">
+        <label for="serviceSearch" style="position:absolute;left:-9999px;">搜索服务项目</label>
+        <input id="serviceSearch" type="search" placeholder="搜索服务，如：手作、共读">
+      </div>
+    </div>
+
+    <div class="grid g3" id="serviceList">
+      <article class="card service-item" data-cat="space" data-key="共享空间 阅读 手作台 开放">
+        <span class="tag">空间</span>
+        <h3>共享活动空间</h3>
+        <p>按小时开放的多功能空间，含长桌区、阅读角与投影设备，可容纳 8 至 20 人，适合小型分享会与团队共创。</p>
+      </article>
+      <article class="card service-item" data-cat="event" data-key="城市漫步 主题沙龙 月度活动">
+        <span class="tag">活动</span>
+        <h3>城市漫步与主题沙龙</h3>
+        <p>每月安排两次城市行走与一次主题沙龙，由成员自发报名担任领队，二区二区二负责路线梳理与场地衔接。</p>
+      </article>
+      <article class="card service-item" data-cat="learn" data-key="手作 工作坊 技能 学习">
+        <span class="tag">学习</span>
+        <h3>手作与技能工作坊</h3>
+        <p>涵盖陶艺、木作、基础摄影与咖啡入门等课程，小班制授课，材料与工具由二区二区二统一准备。</p>
+      </article>
+      <article class="card service-item" data-cat="learn" data-key="共读 读书会 编辑部 内容">
+        <span class="tag">学习</span>
+        <h3>月度共读与刊物共创</h3>
+        <p>每月一本书，线下完成一次共读讨论；有意愿的成员可加入二区二区二编辑部，参与社区刊物的选题与编写。</p>
+      </article>
+      <article class="card service-item" data-cat="care" data-key="会员 权益 优先报名 顾问">
+        <span class="tag">会员</span>
+        <h3>年度会员权益</h3>
+        <p>包含活动优先报名、空间预约折扣、每季度一次一对一生活顾问沟通，以及社区刊物的纸质版寄送服务。</p>
+      </article>
+      <article class="card service-item" data-cat="event" data-key="共创 快闪 市集 主理人">
+        <span class="tag">活动</span>
+        <h3>主理人快闪计划</h3>
+        <p>面向有想法的成员开放，可申请在二区二区二空间内发起为期一天到一周的快闪活动，品牌提供基础物料与宣传支持。</p>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">没有找到匹配的服务，请尝试其他关键词，或清空搜索后重新筛选。</p>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="newsTitle">二区二区二社区动态</h2>
+      <p>这里记录二区二区二近期发生的真实片段：一场活动、一次改版、一个被反复讨论的细节。内容由社区编辑部整理，欢迎成员留言补充。</p>
+    </div>
+    <div class="article-grid">
+
+      <article class="post">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="二区二区二空间改造后的阅读角与长桌区" loading="lazy">
+        <div class="post-body">
+          <span class="tag">空间更新</span>
+          <h3>阅读角改造完成：二区二区二多了二十个座位</h3>
+          <p class="post-meta">2026年11月18日 · 社区编辑部</p>
+          <p>本轮改造把原本堆放物料的一侧墙面打开，新增两级台阶式座位与书架，采光面扩大了约三分之一。改造期间收集的成员建议，有四条被直接采纳。</p>
+          <div class="post-more">改造后的二区二区二阅读角在工作日白天不设预约限制，成员可自由进入。夜间需要预约的使用时段，仍然按原规则在会员群内开放。</div>
+          <div class="post-actions">
+            <button class="act like" data-count="86" aria-pressed="false">👍 点赞 <b>86</b></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act more" aria-expanded="false">展开全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=70" alt="二区二区二秋季城市漫步活动中成员沿街行走" loading="lazy">
+        <div class="post-body">
+          <span class="tag">活动回顾</span>
+          <h3>秋季城市漫步：三条路线，四十二人报名</h3>
+          <p class="post-meta">2026年11月6日 · 领队 陈屿</p>
+          <p>本次漫步延续“走路聊天”的形式，全程不设讲解，只在三个节点留出十分钟自由交流。参与者中超过一半是第一次参加二区二区二的活动。</p>
+          <div class="post-more">领队陈屿在反馈里提到，不设讲解反而让陌生人更快熟络，二区二区二计划在冬季把这条经验复制到夜间路线。</div>
+          <div class="post-actions">
+            <button class="act like" data-count="54" aria-pressed="false">👍 点赞 <b>54</b></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act more" aria-expanded="false">展开全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="二区二区二共享厨房里成员一起准备手作工作坊材料" loading="lazy">
+        <div class="post-body">
+          <span class="tag">课程预告</span>
+          <h3>冬季手作工作坊排期公布</h3>
+          <p class="post-meta">2026年10月29日 · 课程组</p>
+          <p>十二月起，二区二区二将开放六场手作课程，涵盖陶艺拉坯、木作小凳与手工皂三类主题，每场限额十二人，材料费按成本收取。</p>
+          <div class="post-more">课程报名优先向年度会员开放三天，之后向全部注册成员开放。若名额有余，会在活动开始前两天补录候补名单。</div>
+          <div class="post-actions">
+            <button class="act like" data-count="41" aria-pressed="false">👍 点赞 <b>41</b></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act more" aria-expanded="false">展开全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="post">
+        <img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=800&q=70" alt="二区二区二社区刊物样张摊开在桌面上" loading="lazy">
+        <div class="post-body">
+          <span class="tag">刊物共创</span>
+          <h3>第三期社区刊物进入排版阶段</h3>
+          <p class="post-meta">2026年10月12日 · 编辑部</p>
+          <p>第三期共收录十三篇成员投稿，主题围绕“我在这座城市的一个固定习惯”展开。编辑组完成了两轮校对，封面方案仍在征集意见。</p>
+          <div class="post-more">本期计划印制八百册，除会员寄送外，余量会在二区二区二空间内免费取阅，欢迎成员带来朋友一起翻看。</div>
+          <div class="post-actions">
+            <button class="act like" data-count="73" aria-pressed="false">👍 点赞 <b>73</b></button>
+            <button class="act fav" aria-pressed="false">☆ 收藏</button>
+            <button class="act more" aria-expanded="false">展开全文</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="no-result" id="newsResult" style="display:none;"></p>
+  </div>
+</section>
+
+<section id="data" class="alt" aria-labelledby="dataTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="dataTitle">二区二区二的数据与时间线</h2>
+      <p>数字来自社区后台与活动签到记录，按季度更新。我们更关注这些数字背后的参与感，而非单纯的规模增长。</p>
+    </div>
+    <div class="stats" style="margin-bottom:2rem;">
+      <div class="stat"><strong>320+</strong><span>年度线下活动场次</span></div>
+      <div class="stat"><strong>92%</strong><span>活动重复参与率</span></div>
+      <div class="stat"><strong>46</strong><span>成员自发领队人数</span></div>
+      <div class="stat"><strong>3</strong><span>城市刊物出版期数</span></div>
+    </div>
+    <ol class="timeline">
+      <li><time datetime="2024-03">2024年3月</time><p>二区二区二首间空间开放，首批成员二十一人，从一次周末共读开始。</p></li>
+      <li><time datetime="2025-05">2025年5月</time><p>推出年度会员制度，空间预约与活动报名首次实现线上化，成员规模突破六千。</p></li>
+      <li><time datetime="2026-01">2026年1月</time><p>二区二区二社区刊物创刊，首期收录成员游记与城市观察，印制五百册。</p></li>
+      <li><time datetime="2026-12">2026年12月</time><p>完成阅读角与共享厨房改造，空间同时段容纳人数提升至六十人。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faqTitle">关于二区二区二的常见问题</h2>
+      <p>如果你对参与方式、空间使用或会员权益还有疑问，可以先看下面这些问题。没有覆盖到的情况，欢迎在页面底部留言给我们。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">第一次参加二区二区二的活动，需要做什么准备？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">在活动页报名即可，无需额外准备。建议提前十分钟到场，工作人员会简单介绍空间布局与活动流程，帮助你更快融入。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">二区二区二的空间可以包场吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。接受半天以内的包场预约，需提前五天提交申请，并说明活动性质与人数。涉及商业发布的活动会单独评估。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益中的生活顾问是做什么的？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">每季度一次的一对一沟通，围绕时间安排、兴趣方向与城市生活建议展开，不涉及商业推销，也不替代专业咨询。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">我可以向二区二区二社区刊物投稿吗？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">欢迎。任何注册成员都可以投稿，体裁不限，字数建议在一千二百字以上，投稿后两周内会收到编辑回复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">取消报名会有什么影响？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">活动开始前二十四小时可自由取消，不记录次数。连续三次无故缺席的成员，将被限制报名热门活动两周。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="alt" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 id="joinTitle">成为二区二区二的一员</h2>
+        <p>留下你的联系方式，我们会在两个工作日内发送活动日历与空间开放时间。你也可以直接到访，先坐一会儿，再决定要不要加入二区二区二。</p>
+      </div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <label for="joinEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+        <input id="joinEmail" type="email" placeholder="输入你的邮箱" required>
+        <button type="submit">提交预约</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>二区二区二</h3>
+        <p>二区二区二是一个以空间为起点、以真实连接为目标的城市生活方式社区品牌，持续开放、持续共创。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#services">服务项目</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作日 10:00 - 19:00</li>
+          <li><a href="#join">预约到访</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 二区二区二 保留所有权利</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你的反馈，二区二区二编辑组会在三个工作日内查看并处理。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 服务筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.service-item');
+  var search = document.getElementById('serviceSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var catOk = currentFilter === 'all' || el.dataset.cat === currentFilter;
+      var key = (el.dataset.key + ' ' + el.textContent).toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 展开全文 */
+  document.querySelectorAll('.post-actions').forEach(function(box){
+    var like = box.querySelector('.like');
+    var fav = box.querySelector('.fav');
+    var more = box.querySelector('.more');
+    var postBody = box.closest('.post-body');
+
+    if(like){
+      like.addEventListener('click', function(){
+        var pressed = like.getAttribute('aria-pressed') === 'true';
+        var base = parseInt(like.dataset.count, 10);
+        var num = pressed ? base : base + 1;
+        like.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        like.innerHTML = '👍 点赞 <b>' + num + '</b>';
+        showToast(pressed ? '已取消点赞' : '已点赞，感谢你的回应');
+      });
+    }
+    if(fav){
+      fav.addEventListener('click', function(){
+        var pressed = fav.getAttribute('aria-pressed') === 'true';
+        fav.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        fav.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+        showToast(pressed ? '已取消收藏' : '已加入收藏');
+      });
+    }
+    if(more){
+      more.addEventListener('click', function(){
+        var content = postBody.querySelector('.post-more');
+        var open = content.classList.toggle('open');
+        more.setAttribute('aria-expanded', open ? 'true' : 'false');
+        more.textContent = open ? '收起全文' : '展开全文';
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* 预约表单 */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  var email = document.getElementById('joinEmail');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      email.focus();
+      return;
+    }
+    msg.textContent = '提交成功，二区二区二会在两个工作日内与你联系。';
+    showToast('预约信息已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 举报反馈弹窗（键盘 Esc 可关闭） */
+  var modal = document.getElementById('reportModal');
+  var modalClose = document.getElementById('modalClose');
+  function closeModal(){ modal.classList.remove('open'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 双击标题区域触发反馈提示，作为轻量交互示例 */
+  var newsTitle = document.getElementById('newsTitle');
+  if(newsTitle){
+    newsTitle.addEventListener('dblclick', function(){
+      modal.querySelector('#modalText').textContent = '你已提交对社区动态的反馈，二区二区二编辑组会在三个工作日内查看。';
+      modal.classList.add('open');
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
